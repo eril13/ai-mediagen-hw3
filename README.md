@@ -21,6 +21,6 @@ and put the child's name or gender in the prompt.
 
 | Rejected: k01 (signature-like scribble, bottom right) | Passed: k156 |
 |---|---|
-| <img src="hw3-k01-retry.png" width="380"> | <img src="hw3-k156-pass.png" width="380"> |
+| <img src="hw3-k01-signature.png" width="380"> | <img src="hw3-k156-signature.png" width="380"> |
 
 
