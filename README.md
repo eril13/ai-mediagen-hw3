@@ -11,8 +11,16 @@
 so I used the Module 2 judge (GLM-5.3-Flash). It hit "System is overloaded" (529) on many calls,
 so I retried the missing ones in rounds with 2 parallel calls.
 
+![Picture sheet](hw3-contact-sheet.png)
+
 **Result:** 6 of 200 passed (3%), far below my 50% floor. Almost every rejection was the same:
-Sana draws a small signature in the bottom-right corner, which the prompt can't prevent.
-The judge didn't notice that all children look like the same boy: the prompt has no name or gender,
+Sana draws a small artist signature in the bottom-right corner, which the prompt can't prevent.
+The judge didn't notice that all children look the same (compare Lukas and Elsa): the prompt has no name or gender,
 and the worker uses a fixed seed. Possible solution for the next time: crop or inpaint the corner after generation,
 and put the child's name or gender in the prompt.
+
+| Rejected: k01 (signature-like scribble, bottom right) | Passed: k156 |
+|---|---|
+| <img src="hw3-k01-retry.png" width="380"> | <img src="hw3-k156-pass.png" width="380"> |
+
+
